@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3A75,100:3B82F6&height=200&section=header&text=Hi%20there!%20I'm%20Ruben&fontSize=48&fontColor=ffffff&fontAlignY=36" alt="Hi there! I'm Ruben" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3A75,100:3B82F6&height=200&section=header&text=Hi%20there!%20I'm%20Ruben&fontSize=48&fontColor=ffffff&fontAlignY=36" alt="Hello World! I'm <Ruben :D>" width="100%" />
 </p>
 
 <h3 align="center">🤖 Robotics · 💻 Web Development · 📊 Data & AI · 🎮 Video Games</h3>
